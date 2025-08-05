@@ -30,6 +30,13 @@
     <tag>aalto-xml-1.3.3</tag>
   </scm>
 
+  <distributionManagement>
+     <repository>
+       <id>displaynote-maven-feeds</id>
+       <url>https://pkgs.dev.azure.com/displaynote-devops/_packaging/displaynote-maven-feeds/maven/v1</url>
+     </repository>
+  </distributionManagement>
+
   <properties>
     <!-- 05-Mar-2019, tatu: We can still produce JDK 1.6 compatible jar, but must
           build with JDK 8. This for Aalto 1.2.
