@@ -1860,6 +1860,7 @@ public class AsyncByteArrayScanner
          * That's legal, assuming declaration was found later on...
          * let's check
          */
+        /* vvv DN-CHANGED vvv
         if (!_elemAllNsBound) {
             if (!_tokenName.isBound()) { // element itself unbound
                 reportUnboundPrefix(_tokenName, false);
@@ -1871,6 +1872,7 @@ public class AsyncByteArrayScanner
                 }
             }
         }
+        ^^^ DN-CHANGED ^^^ */
 
         return (_currToken = START_ELEMENT);
     }
